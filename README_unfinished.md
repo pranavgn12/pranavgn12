@@ -29,7 +29,7 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" height="40">
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" height="28">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" alt="Fedora" height="40">
@@ -55,16 +55,20 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 
 <div align="center">
 
-![Pranav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranavgn12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranavgn12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=pranavgn12&theme=tokyonight&hide_border=true)
+<table>
+<tr>
+<td><img src="https://github-readme-stats.vercel.app/api?username=pranavgn12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Pranav's GitHub Stats" width="100%"></td>
+<td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavgn12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" width="100%"></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="https://streak-stats.demolab.com?user=pranavgn12&theme=tokyonight&hide_border=true" alt="GitHub Streak"></td>
+</tr>
+</table>
 
 </div>
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=pranavgn12&style=for-the-badge&color=blueviolet)
+![Profile Views](https://komarev.com/ghpvc/?username=pranavgn12&style=flat&color=blueviolet)
 
 </div>
