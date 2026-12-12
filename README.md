@@ -66,7 +66,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
   <img src="https://skillicons.dev/icons?i=linkedin" width="38" alt="LinkedIn"/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" alt="Instagram"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/discord/5865F2" width="38" alt="Discord"/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/scratch/F9A825" width="38" alt="Scratch"/>
