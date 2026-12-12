@@ -58,15 +58,27 @@ Computer Science Engineering student at **JSS Science and Technology University*
 
 </div>
 
-### 📫 Reach Out to Me
+## 🤝 Let’s Connect
 
-<p>
-<a href="https://www.linkedin.com/in/pranav-gn/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="20" height="20"></a> <a href="https://www.linkedin.com/in/pranav-gn/" style="text-decoration:none">Pranav GN</a><br>
-<a href="https://www.instagram.com/_pranavgn_/"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="20" height="20"></a> <a href="https://www.instagram.com/_pranavgn_/" style="text-decoration:none">_pranavgn_</a><br>
-<a href="https://scratch.mit.edu/users/pranavhaha/"><img src="https://cdn.simpleicons.org/scratch/F9A825" alt="Scratch" width="20" height="20"></a> <a href="https://scratch.mit.edu/users/pranavhaha/" style="text-decoration:none">Pranavhaha</a><br>
-<a href="https://discord.com/users/1165323951807934514"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="Discord" width="20" height="20"></a> <a href="https://discord.com/users/1165323951807934514" style="text-decoration:none">meowfuzz</a><br>
-<a href="mailto:pranavgn2005@gmail.com"><img src="https://img.icons8.com/fluency/48/new-post.png" alt="Email" width="20" height="20"></a> <a href="mailto:pranavgn2005@gmail.com" style="text-decoration:none">pranavgn2005@gmail.com</a>
-</p>
+<div align="center">
+
+<a href="https://www.linkedin.com/in/pranav-gn/">
+  <img src="https://img.shields.io/badge/LinkedIn-Pranav_GN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:pranavgn2005@gmail.com">
+  <img src="https://img.shields.io/badge/Email-pranavgn2005-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.instagram.com/_pranavgn_/">
+  <img src="https://img.shields.io/badge/Instagram-_pranavgn_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+<a href="https://discord.com/users/1165323951807934514">
+  <img src="https://img.shields.io/badge/Discord-meowfuzz-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+</a>
+<a href="https://scratch.mit.edu/users/pranavhaha/">
+  <img src="https://img.shields.io/badge/Scratch-Pranavhaha-F9A825?style=for-the-badge&logo=scratch&logoColor=white" alt="Scratch"/>
+</a>
+
+</div>
 
 <div align="center">
 
