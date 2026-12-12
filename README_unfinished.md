@@ -60,25 +60,13 @@ Computer Science Engineering student at **JSS Science and Technology University*
 
 ## 🤝 Let’s Connect
 
-<div align="center">
-
-<a href="https://www.linkedin.com/in/pranav-gn/">
-  <img src="https://img.shields.io/badge/LinkedIn-Pranav_GN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:pranavgn2005@gmail.com">
-  <img src="https://img.shields.io/badge/Email-pranavgn2005-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://www.instagram.com/_pranavgn_/">
-  <img src="https://img.shields.io/badge/Instagram-_pranavgn_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-<a href="https://discord.com/users/1165323951807934514">
-  <img src="https://img.shields.io/badge/Discord-meowfuzz-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-</a>
-<a href="https://scratch.mit.edu/users/pranavhaha/">
-  <img src="https://img.shields.io/badge/Scratch-Pranavhaha-F9A825?style=for-the-badge&logo=scratch&logoColor=white" alt="Scratch"/>
-</a>
-
-</div>
+<p>
+<a href="https://www.linkedin.com/in/pranav-gn/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="20" height="20" style="vertical-align:middle"></a> <a href="https://www.linkedin.com/in/pranav-gn/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">Pranav GN</a><br>
+<a href="https://www.instagram.com/_pranavgn_/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="20" height="20" style="vertical-align:middle"></a> <a href="https://www.instagram.com/_pranavgn_/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">_pranavgn_</a><br>
+<a href="https://scratch.mit.edu/users/pranavhaha/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/scratch/F9A825" alt="Scratch" width="20" height="20" style="vertical-align:middle"></a> <a href="https://scratch.mit.edu/users/pranavhaha/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">Pranavhaha</a><br>
+<a href="https://discord.com/users/1165323951807934514" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="Discord" width="20" height="20" style="vertical-align:middle"></a> <a href="https://discord.com/users/1165323951807934514" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">meowfuzz</a><br>
+<a href="mailto:pranavgn2005@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/fluency/48/new-post.png" alt="Email" width="20" height="20" style="vertical-align:middle"></a> <a href="mailto:pranavgn2005@gmail.com" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">pranavgn2005@gmail.com</a>
+</p>
 
 <div align="center">
 
