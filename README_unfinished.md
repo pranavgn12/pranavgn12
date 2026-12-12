@@ -20,7 +20,7 @@ I'm passionate about AI/ML, neural networks, self-supervised learning, and compu
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,cpp,js,react,fastapi,c,java,mysql,nodejs,bash,linux,html,css" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js,c,java,mysql,nodejs,bash,linux,html,css" alt="Tech stack" />
 
 </div>
 
