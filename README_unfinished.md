@@ -58,18 +58,41 @@ Computer Science Engineering student at **JSS Science and Technology University*
 
 </div>
 
-## 🤝 Let’s Connect
 
-<p>
-<a href="https://www.linkedin.com/in/pranav-gn/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="20" height="20" style="vertical-align:middle"></a> <a href="https://www.linkedin.com/in/pranav-gn/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">Pranav GN</a><br>
-<a href="https://www.instagram.com/_pranavgn_/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="20" height="20" style="vertical-align:middle"></a> <a href="https://www.instagram.com/_pranavgn_/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">_pranavgn_</a><br>
-<a href="https://scratch.mit.edu/users/pranavhaha/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/scratch/F9A825" alt="Scratch" width="20" height="20" style="vertical-align:middle"></a> <a href="https://scratch.mit.edu/users/pranavhaha/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">Pranavhaha</a><br>
-<a href="https://discord.com/users/1165323951807934514" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="Discord" width="20" height="20" style="vertical-align:middle"></a> <a href="https://discord.com/users/1165323951807934514" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">meowfuzz</a><br>
-<a href="mailto:pranavgn2005@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/fluency/48/new-post.png" alt="Email" width="20" height="20" style="vertical-align:middle"></a> <a href="mailto:pranavgn2005@gmail.com" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">pranavgn2005@gmail.com</a>
-</p>
+
+## 🤝 Let's Connect
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=pranavgn12&style=flat&color=blueviolet)
+<a href="https://www.linkedin.com/in/pranav-gn/">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="38" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/_pranavgn_/">
+  <img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" alt="Instagram"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://scratch.mit.edu/users/pranavhaha/">
+  <img src="https://cdn.simpleicons.org/scratch/F9A825" width="38" alt="Scratch"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://discord.com/users/1165323951807934514">
+  <img src="https://cdn.simpleicons.org/discord/5865F2" width="38" alt="Discord"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:pranavgn2005@gmail.com">
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" alt="Email"/>
+</a>
+
+<br/>
+
+[LinkedIn](https://www.linkedin.com/in/pranav-gn/)&nbsp;&nbsp;&nbsp;&nbsp;
+[Instagram](https://www.instagram.com/_pranavgn_/)&nbsp;&nbsp;&nbsp;&nbsp;
+[Scratch](https://scratch.mit.edu/users/pranavhaha/)&nbsp;&nbsp;&nbsp;&nbsp;
+[Discord](https://discord.com/users/1165323951807934514)&nbsp;&nbsp;&nbsp;&nbsp;
+[Email](mailto:pranavgn2005@gmail.com)
+</div>
+
 
 </div>
+
