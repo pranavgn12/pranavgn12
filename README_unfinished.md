@@ -69,6 +69,6 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 
 <div align="center">
 
-[Profile views](https://komarev.com/ghpvc/?username=pranavgn12&style=flat&color=blueviolet)
+<span style="color: #ffffff;">Profile views</span> <img src="https://komarev.com/ghpvc/?username=pranavgn12&amp;label=&amp;style=flat&amp;color=blueviolet" alt="Profile view count">
 
 </div>
