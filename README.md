@@ -8,7 +8,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
 
 | Project | Description |
 |:--|:--|
-| [Mini JEPA Shapes Prediction](https://github.com/pranavgn12/Mini-jepa-shapes-prediction) | A compact research-style image completion project that trains a self-supervised JEPA-style model to predict missing regions of simple geometric shapes. |
+| [Mini JEPA Shapes Prediction](https://github.com/pranavgn12/Mini-jepa-shapes-prediction) | A compact research-style image completion project that trains a self-supervised JEPA-style model to predict missing regions of simple geometric shapes. (Still thinking ways to improve Output and Learn better|
 | [Neural Network Prediction of a Chaotic Double Pendulum](https://github.com/pranavgn12/Neural-network-prediction-of-chaotic-double-pendulum-motion) | A PyTorch project that learns the dynamics of a chaotic double pendulum and compares the learned model with the exact physical solution. |
 | [Blockchain Charity Donation Simulation](https://github.com/pranavgn12/Blockchain-charity-donation-simulation) | An educational blockchain platform demonstrating signed donations, campaign voting, fund release, mining, validation, refunds, and recovery. |
 | [Fluid Simulation](https://github.com/pranavgn12/Fluid-Simulation) | Fluid simulation based on the Navier–Stokes equations. |
