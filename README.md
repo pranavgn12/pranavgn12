@@ -24,7 +24,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://img.shields.io/badge/AI%20%26%20ML-292d3b?style=flat-square&logoColor=white" width="100"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=git,github,gitlab,npm,vscode" alt="Tech stack" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/make" height="40"  alt="Tech stack" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/huggingface" height="40"  alt="Tech stack" />
+<img src="https://cdn.simpleicons.org/huggingface" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 </div>
 
 ## 🎨 Design & Creative Tools
@@ -38,8 +38,10 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://skillicons.dev/icons?i=ps,ae,pr,ai" alt="Design and creative tools" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" alt="GIMP" height="40">&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/markdown/6B7280" alt="Markdown" height="40">&nbsp;&nbsp;
-
-
+<img src="https://cdn.simpleicons.org/audacity" alt="audacity" height="40">&nbsp;&nbsp;
+<img src="https://krita.org/images/krita-logo-dark.svg"
+     height="40"
+     alt="Krita" />
 </div>
 
 ## 📊 GitHub Statistics
