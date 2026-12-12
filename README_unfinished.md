@@ -68,6 +68,6 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=pranavgn12&style=for-the-badge&color=blue)
+![Profile Views](https://komarev.com/ghpvc/?username=pranavgn12&style=for-the-badge&color=blueviolet)
 
 </div>
