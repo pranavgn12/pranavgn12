@@ -72,12 +72,12 @@ Computer Science Engineering student at **JSS Science and Technology University*
   <img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" alt="Instagram"/>
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://scratch.mit.edu/users/pranavhaha/">
-  <img src="https://cdn.simpleicons.org/scratch/F9A825" width="38" alt="Scratch"/>
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://discord.com/users/1165323951807934514">
   <img src="https://cdn.simpleicons.org/discord/5865F2" width="38" alt="Discord"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://scratch.mit.edu/users/pranavhaha/">
+  <img src="https://cdn.simpleicons.org/scratch/F9A825" width="38" alt="Scratch"/>
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:pranavgn2005@gmail.com">
@@ -88,8 +88,8 @@ Computer Science Engineering student at **JSS Science and Technology University*
 
 [LinkedIn](https://www.linkedin.com/in/pranav-gn/)&nbsp;&nbsp;&nbsp;&nbsp;
 [Instagram](https://www.instagram.com/_pranavgn_/)&nbsp;&nbsp;&nbsp;&nbsp;
-[Scratch](https://scratch.mit.edu/users/pranavhaha/)&nbsp;&nbsp;&nbsp;&nbsp;
 [Discord](https://discord.com/users/1165323951807934514)&nbsp;&nbsp;&nbsp;&nbsp;
+[Scratch](https://scratch.mit.edu/users/pranavhaha/)&nbsp;&nbsp;&nbsp;&nbsp;
 [Email](mailto:pranavgn2005@gmail.com)
 </div>
 
