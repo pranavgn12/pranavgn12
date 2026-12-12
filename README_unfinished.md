@@ -61,6 +61,16 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 
 </div>
 
+## 📫 Reach Out to Me
+
+<div align="center">
+
+<a href="https://www.instagram.com/_pranavgn_/" target="_blank"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" height="40"></a>
+<a href="https://www.linkedin.com/in/pranav-gn/" target="_blank"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" height="40"></a>
+<a href="https://scratch.mit.edu/users/pranavhaha/projects/" target="_blank"><img src="https://cdn.simpleicons.org/scratch/F7A41D" alt="Scratch" height="40"></a>
+
+</div>
+
 ## 📊 GitHub Statistics
 
 <div align="center">
