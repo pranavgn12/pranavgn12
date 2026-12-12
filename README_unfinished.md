@@ -32,6 +32,7 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" height="40">
 <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="Bash" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" height="40">
+<img src="https://img.shields.io/badge/AIML-1F2937?style=for-the-badge&logo=probot&logoColor=white" alt="AIML" height="40">
 
 </div>
 
