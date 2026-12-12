@@ -12,7 +12,7 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 |:--|:--|
 | [Mini JEPA Shapes Prediction](https://github.com/pranavgn12/Mini-jepa-shapes-prediction) | A compact research-style image completion project that trains a self-supervised JEPA-style model to predict missing regions of simple geometric shapes. |
 | [Fluid Simulation](https://github.com/pranavgn12/Fluid-Simulation) | Fluid simulation based on the Navier–Stokes equations. |
-| [Chaotic Double Pendulum](https://github.com/pranavgn12/Neural-network-prediction-of-chaotic-double-pendulum-motion) | A PyTorch project that learns the dynamics of a chaotic double pendulum and compares the learned model with the exact physical solution. |
+| [Neural Network Prediction of a Chaotic Double Pendulum](https://github.com/pranavgn12/Neural-network-prediction-of-chaotic-double-pendulum-motion) | A PyTorch project that learns the dynamics of a chaotic double pendulum and compares the learned model with the exact physical solution. |
 | [Double Pendulum Simulation](https://github.com/pranavgn12/Double-pendulum-simulation) | Real-time double pendulum simulation built with C and Raylib. |
 | [Intrusion Detection System](https://github.com/pranavgn12/Intrusion-Detection-System) | Random Forest model for analyzing network packets and classifying attacks from two-second time windows. |
 | [Blockchain Charity Donation Simulation](https://github.com/pranavgn12/Blockchain-charity-donation-simulation) | An educational blockchain platform demonstrating signed donations, campaign voting, fund release, mining, validation, refunds, and recovery. |
@@ -68,6 +68,6 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=pranavgn12&style=for-the-badge&color=blueviolet)
+![Profile Views](https://komarev.com/ghpvc/?username=pranavgn12&style=for-the-badge&color=blue)
 
 </div>
