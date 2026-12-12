@@ -76,7 +76,7 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 <a href="https://www.instagram.com/_pranavgn_/"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="20" height="20"></a> <a href="https://www.instagram.com/_pranavgn_/">_pranavgn_</a><br>
 <a href="https://scratch.mit.edu/users/pranavhaha/"><img src="https://cdn.simpleicons.org/scratch/F9A825" alt="Scratch" width="20" height="20"></a> <a href="https://scratch.mit.edu/users/pranavhaha/">Pranavhaha</a><br>
 <a href="https://discord.com/users/1165323951807934514"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="Discord" width="20" height="20"></a> meowfuzz<br>
-📧 <a href="mailto:pranavgn2005@gmail.com">pranavgn2005@gmail.com</a>
+<a href="mailto:pranavgn2005@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="20" height="20"></a> <a href="mailto:pranavgn2005@gmail.com">pranavgn2005@gmail.com</a>
 </p>
 
 <div align="center">
