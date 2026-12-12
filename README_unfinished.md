@@ -51,16 +51,6 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 
 </div>
 
-## 🖥️ Operating Systems
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" alt="Fedora" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" alt="Windows 11" height="40">
-
-</div>
-
 ### 📫 Reach Out to Me
 
 - Instagram: [@_pranavgn_](https://www.instagram.com/_pranavgn_/)
