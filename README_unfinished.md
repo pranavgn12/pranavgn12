@@ -1,61 +1,54 @@
 <div align="center">
 
-# 👋 Hey, I'm Pranav
+# Hi, I'm Pranav 👋
 
-### Builder of curious things at the intersection of AI, physics, and software.
+### Building projects across AI, simulation, systems, and web development
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/pranavgn12)
-[![Projects](https://img.shields.io/badge/Explore-Projects-2ea44f?style=for-the-badge&logo=github)](https://github.com/pranavgn12?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-pranavgn12-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranavgn12)
 [![Profile Views](https://komarev.com/ghpvc/?username=pranavgn12&style=for-the-badge&color=blueviolet)](https://github.com/pranavgn12)
 
 </div>
 
----
+## 🚀 Pinned Projects
 
-## 🚀 Featured projects
-
-| Project | What it does | Explore |
-|---|---|---|
-| 🧩 **Mini JEPA Shapes Prediction** | A compact self-supervised, JEPA-style model that learns to predict masked regions of geometric images. | [![Open project](https://img.shields.io/badge/OPEN-Project-6f42c1?style=for-the-badge&logo=github)](https://github.com/pranavgn12/Mini-jepa-shapes-prediction) |
-| 🌀 **Chaotic Double Pendulum — Neural Network** | Learns pendulum dynamics from simulation data and compares predictions with the physical solution. | [![Open project](https://img.shields.io/badge/OPEN-Project-0969da?style=for-the-badge&logo=github)](https://github.com/pranavgn12/Neural-network-prediction-of-chaotic-double-pendulum-motion) |
-| ⛓️ **Blockchain Charity Donation Simulation** | A three-node blockchain demo for transparent campaigns, signed donations, voting, fund release, and recovery. | [![Open project](https://img.shields.io/badge/OPEN-Project-1f883d?style=for-the-badge&logo=github)](https://github.com/pranavgn12/Blockchain-charity-donation-simulation) |
-| 🧠 **Mental Health Chatbot (RAG)** | A full-stack support chatbot with document retrieval, chat history, profiles, and long-term memory. | [![Open project](https://img.shields.io/badge/OPEN-Project-dc6b24?style=for-the-badge&logo=github)](https://github.com/pranavgn12/mental-health-chatbot) |
-| 🌊 **Fluid Simulation** | A fluid simulation based on the Navier–Stokes equations. | [![Open project](https://img.shields.io/badge/OPEN-Project-0078d4?style=for-the-badge&logo=github)](https://github.com/pranavgn12/Fluid-Simulation) |
-| 🛡️ **Intrusion Detection System** | Uses a Random Forest model to classify network packets collected over short time windows. | [![Open project](https://img.shields.io/badge/OPEN-Project-e5534b?style=for-the-badge&logo=github)](https://github.com/pranavgn12/Intrusion-Detection-System) |
+| Project | Description |
+|:--|:--|
+| [![Mini JEPA Shapes Prediction](https://img.shields.io/badge/Mini--JEPA-Shapes%20Prediction-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/pranavgn12/Mini-jepa-shapes-prediction) | A compact research-style image completion project that trains a self-supervised JEPA-style model to predict missing regions of simple geometric shapes. |
+| [![Fluid Simulation](https://img.shields.io/badge/Fluid-Simulation-00599C?style=for-the-badge&logo=c&logoColor=white)](https://github.com/pranavgn12/Fluid-Simulation) | Fluid simulation based on the Navier-Stokes equations. |
+| [![Chaotic Double Pendulum](https://img.shields.io/badge/Neural%20Network-Chaotic%20Pendulum-3776AB?style=for-the-badge&logo=pytorch&logoColor=white)](https://github.com/pranavgn12/Neural-network-prediction-of-chaotic-double-pendulum-motion) | A PyTorch project that learns the dynamics of a chaotic double pendulum and compares the learned model with the exact physical solution. |
+| [![Double Pendulum](https://img.shields.io/badge/Double-Pendulum-00599C?style=for-the-badge&logo=c&logoColor=white)](https://github.com/pranavgn12/Double-pendulum-simulation) | Real-time double pendulum simulation built with C and Raylib. |
+| [![Intrusion Detection](https://img.shields.io/badge/Intrusion-Detection-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/pranavgn12/Intrusion-Detection-System) | Random Forest model for analyzing network packets and classifying attacks from two-second time windows. |
+| [![Blockchain Charity](https://img.shields.io/badge/Blockchain-Charity-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](https://github.com/pranavgn12/Blockchain-charity-donation-simulation) | A blockchain-based charity platform demonstrating signed donations, campaign voting, fund release, mining, validation, refunds, and recovery. |
 
 <div align="center">
 
-[![All repositories](https://img.shields.io/badge/✨%20SEE%20ALL%20MY%20REPOSITORIES-181717?style=for-the-badge&logo=github)](https://github.com/pranavgn12?tab=repositories)
+[![Explore Repositories](https://img.shields.io/badge/Explore-All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranavgn12?tab=repositories)
 
 </div>
 
-## 🛠️ Tech stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![V](https://img.shields.io/badge/V-5D87BF?style=for-the-badge&logo=v&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </div>
 
-## 📊 GitHub at a glance
+## 📊 GitHub Statistics
 
 <div align="center">
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=pranavgn12&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/pranavgn12)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranavgn12&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/pranavgn12?tab=repositories)
+![Pranav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranavgn12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 
-</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranavgn12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
----
-
-<div align="center">
-
-*Thanks for stopping by — feel free to explore, star, and connect!* ✨
+![GitHub Streak](https://streak-stats.demolab.com?user=pranavgn12&theme=tokyonight&hide_border=true)
 
 </div>
