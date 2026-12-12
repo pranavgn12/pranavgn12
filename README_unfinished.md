@@ -49,6 +49,7 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-original.svg" alt="Adobe Illustrator" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" alt="GIMP" height="40">
 <img src="https://cdn.simpleicons.org/markdown/6B7280" alt="Markdown" height="40">
+<img src="https://cdn.simpleicons.org/overleaf/47A141" alt="Overleaf" height="40">
 
 </div>
 
