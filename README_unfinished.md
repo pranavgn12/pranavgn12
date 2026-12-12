@@ -1,9 +1,8 @@
 <div>
 
-### Hey 👋 I'm Pranav G N!,
+### Hey 👋 I'm Pranav,
 
-Computer Science Engineering student at JSS Science and Technology University.
-I'm passionate about AI/ML, neural networks, self-supervised learning, and computer vision. I've worked on deep learning, RAG-based applications, latent representation learning, and full-stack development. I enjoy exploring new ideas, understanding the principles behind them, and discovering how they connect to the world around us.
+Computer Science Engineering student at **JSS Science and Technology University**, interested in **AI/ML, neural networks, and self-supervised learning**. I've worked on deep learning, RAG-based applications, and full-stack development. I'm also passionate about **science and technology**, and enjoy exploring scientific ideas, understanding how things work, and keeping up with new discoveries.
 
 ## 📌 Pinned Projects
 
@@ -18,23 +17,28 @@ I'm passionate about AI/ML, neural networks, self-supervised learning, and compu
 ## 🛠️ Tech Stack
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,mysql,linux,bash,html,css,js,nodejs,neovim,ubuntu" alt="Tech stack" />&nbsp;
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,mysql,linux,bash,windows,html,css,js,nodejs,neovim,ubuntu" alt="Tech stack" />&nbsp;
 <img src="https://cdn.simpleicons.org/fedora/FFFFFF"
      width="46"
      height="46" />&nbsp;
-<img src="https://img.shields.io/badge/AI%20%2F%20ML-6C5CE7?style=flat-square&logoColor=white" width="100"/>
+<img src="https://img.shields.io/badge/AI%20%26%20ML-292d3b?style=flat-square&logoColor=white" width="100"/>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,npm,vscode" alt="Tech stack" />&nbsp;
+<img src="https://cdn.simpleicons.org/make" height="40"  alt="Tech stack" />&nbsp;
+<img src="https://cdn.simpleicons.org/huggingface" height="40"  alt="Tech stack" />&nbsp;
 </div>
 
 ## 🎨 Design & Creative Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=figma,ps,ae,pr,blender,ai" alt="Design and creative tools" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" alt="GIMP" height="40">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" alt="Inkscape" height="40">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/markdown/6B7280" alt="Markdown" height="40">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=figma" alt="Design and creative tools" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/overleaf/47A141" alt="Overleaf" height="40">
+<img src="https://skillicons.dev/icons?i=blender" alt="Design and creative tools" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" alt="Inkscape" height="40">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ps,ae,pr,ai" alt="Design and creative tools" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" alt="GIMP" height="40">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/markdown/6B7280" alt="Markdown" height="40">&nbsp;&nbsp;
+
 
 </div>
 
@@ -54,7 +58,7 @@ I'm passionate about AI/ML, neural networks, self-supervised learning, and compu
 
 </div>
 
-### 📫 Reach Out to Me
+## 🤝 Let’s Connect
 
 <p>
 <a href="https://www.linkedin.com/in/pranav-gn/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="20" height="20" style="vertical-align:middle"></a> <a href="https://www.linkedin.com/in/pranav-gn/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; vertical-align:middle">Pranav GN</a><br>
