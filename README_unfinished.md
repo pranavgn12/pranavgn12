@@ -72,10 +72,10 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 ### 📫 Reach Out to Me
 
 <p>
-<a href="https://www.linkedin.com/in/pranav-gn/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" height="20"></a> <a href="https://www.linkedin.com/in/pranav-gn/">Pranav GN</a><br>
-<a href="https://x.com/pranav_gn"><img src="https://cdn.simpleicons.org/x/000000" alt="X" height="20"></a> <a href="https://x.com/pranav_gn">@pranav_gn</a><br>
-<a href="https://www.instagram.com/_pranavgn_/"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" height="20"></a> <a href="https://www.instagram.com/_pranavgn_/">@_pranavgn_</a><br>
-<a href="https://scratch.mit.edu/users/pranavhaha/projects/"><img src="https://cdn.simpleicons.org/scratch/4D97FF" alt="Scratch" height="20"></a> <a href="https://scratch.mit.edu/users/pranavhaha/projects/">Pranavhaha</a>
+<a href="https://www.linkedin.com/in/pranav-gn/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" height="20"></a> <a href="https://www.linkedin.com/in/pranav-gn/">Pranav GN</a><br>
+<a href="https://x.com/pranav_gn"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X" height="20"></a> <a href="https://x.com/pranav_gn">pranav_gn</a><br>
+<a href="https://www.instagram.com/_pranavgn_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" height="20"></a> <a href="https://www.instagram.com/_pranavgn_/">_pranavgn_</a><br>
+<a href="https://scratch.mit.edu/users/pranavhaha/projects/"><img src="https://img.shields.io/badge/Scratch-4D97FF?style=flat&logo=scratch&logoColor=white" alt="Scratch" height="20"></a> <a href="https://scratch.mit.edu/users/pranavhaha/projects/">Pranavhaha</a>
 </p>
 
 <div align="center">
