@@ -1,10 +1,9 @@
 <div align="center">
 
-# Hi, I'm Pranav 👋
+Hey 👋 I'm Pranav G N!,
 
-</div>
-
-I’m passionate about science and technology, and I enjoy turning ideas into practical projects. My work spans AI and machine learning, physics simulations, systems programming, blockchain, web applications, and IoT.
+Computer Science Engineering student at JSS Science and Technology University.
+I'm passionate about AI/ML, neural networks, self-supervised learning, and computer vision. I've worked on deep learning, RAG-based applications, latent representation learning, and full-stack development. I enjoy exploring new ideas, understanding the principles behind them, and discovering how they connect to the world around us.
 
 ## 📌 Pinned Projects
 
