@@ -1,6 +1,6 @@
-<div align="center">
+<div>
 
-Hey 👋 I'm Pranav G N!,
+### Hey 👋 I'm Pranav G N!,
 
 Computer Science Engineering student at JSS Science and Technology University.
 I'm passionate about AI/ML, neural networks, self-supervised learning, and computer vision. I've worked on deep learning, RAG-based applications, latent representation learning, and full-stack development. I enjoy exploring new ideas, understanding the principles behind them, and discovering how they connect to the world around us.
@@ -10,18 +10,20 @@ I'm passionate about AI/ML, neural networks, self-supervised learning, and compu
 | Project | Description |
 |:--|:--|
 | [Mini JEPA Shapes Prediction](https://github.com/pranavgn12/Mini-jepa-shapes-prediction) | A compact research-style image completion project that trains a self-supervised JEPA-style model to predict missing regions of simple geometric shapes. |
-| [Fluid Simulation](https://github.com/pranavgn12/Fluid-Simulation) | Fluid simulation based on the Navier–Stokes equations. |
 | [Neural Network Prediction of a Chaotic Double Pendulum](https://github.com/pranavgn12/Neural-network-prediction-of-chaotic-double-pendulum-motion) | A PyTorch project that learns the dynamics of a chaotic double pendulum and compares the learned model with the exact physical solution. |
-| [Double Pendulum Simulation](https://github.com/pranavgn12/Double-pendulum-simulation) | Real-time double pendulum simulation built with C and Raylib. |
-| [Intrusion Detection System](https://github.com/pranavgn12/Intrusion-Detection-System) | Random Forest model for analyzing network packets and classifying attacks from two-second time windows. |
 | [Blockchain Charity Donation Simulation](https://github.com/pranavgn12/Blockchain-charity-donation-simulation) | An educational blockchain platform demonstrating signed donations, campaign voting, fund release, mining, validation, refunds, and recovery. |
+| [Fluid Simulation](https://github.com/pranavgn12/Fluid-Simulation) | Fluid simulation based on the Navier–Stokes equations. |
+| [Intrusion Detection System](https://github.com/pranavgn12/Intrusion-Detection-System) | Random Forest model for analyzing network packets and classifying attacks from two-second time windows. |
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,c,java,mysql,nodejs,bash,linux,html,css" alt="Tech stack" />
-
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,mysql,linux,bash,html,css,js,nodejs,neovim,ubuntu" alt="Tech stack" />&nbsp;
+<img src="https://cdn.simpleicons.org/fedora/FFFFFF"
+     width="46"
+     height="46" />&nbsp;
+<img src="https://img.shields.io/badge/AI%20%2F%20ML-6C5CE7?style=flat-square&logoColor=white" width="100"/>
 </div>
 
 ## 🎨 Design & Creative Tools
