@@ -53,12 +53,6 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 
 </div>
 
-### 📫 Reach Out to Me
-
-- Instagram: [@_pranavgn_](https://www.instagram.com/_pranavgn_/)
-- LinkedIn: [Pranav GN](https://www.linkedin.com/in/pranav-gn/)
-- Scratch: [Pranavhaha](https://scratch.mit.edu/users/pranavhaha/projects/)
-
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -74,6 +68,14 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 </table>
 
 </div>
+
+### 📫 Reach Out to Me
+
+<p>
+<a href="https://www.instagram.com/_pranavgn_/"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" height="18"></a> <a href="https://www.instagram.com/_pranavgn_/">@_pranavgn_</a><br>
+<a href="https://www.linkedin.com/in/pranav-gn/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" height="18"></a> <a href="https://www.linkedin.com/in/pranav-gn/">Pranav GN</a><br>
+<a href="https://scratch.mit.edu/users/pranavhaha/projects/"><img src="https://cdn.simpleicons.org/scratch/4D97FF" alt="Scratch" height="18"></a> <a href="https://scratch.mit.edu/users/pranavhaha/projects/">Pranavhaha</a>
+</p>
 
 <div align="center">
 
