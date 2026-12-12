@@ -6,7 +6,7 @@
 
 I’m passionate about science and technology, and I enjoy turning ideas into practical projects. My work spans AI and machine learning, physics simulations, systems programming, blockchain, web applications, and IoT.
 
-## 🚀 Pinned Projects
+## 📌 Pinned Projects
 
 | Project | Description |
 |:--|:--|
@@ -69,6 +69,6 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=pranavgn12&style=flat&color=blueviolet)
+[Profile views](https://komarev.com/ghpvc/?username=pranavgn12&style=flat&color=blueviolet)
 
 </div>
