@@ -74,7 +74,7 @@ I’m passionate about science and technology, and I enjoy turning ideas into pr
 <p>
 <a href="https://www.linkedin.com/in/pranav-gn/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="20" height="20"></a> <a href="https://www.linkedin.com/in/pranav-gn/">Pranav GN</a><br>
 <a href="https://www.instagram.com/_pranavgn_/"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="20" height="20"></a> <a href="https://www.instagram.com/_pranavgn_/">_pranavgn_</a><br>
-<a href="https://scratch.mit.edu/users/pranavhaha/projects/"><img src="https://cdn.simpleicons.org/scratch/F9A825" alt="Scratch" width="20" height="20"></a> <a href="https://scratch.mit.edu/users/pranavhaha/projects/">Pranavhaha</a><br>
+<a href="https://scratch.mit.edu/users/pranavhaha/"><img src="https://cdn.simpleicons.org/scratch/F9A825" alt="Scratch" width="20" height="20"></a> <a href="https://scratch.mit.edu/users/pranavhaha/">Pranavhaha</a><br>
 <a href="https://discord.com/users/1165323951807934514"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="Discord" width="20" height="20"></a> meowfuzz<br>
 📧 <a href="mailto:pranavgn2005@gmail.com">pranavgn2005@gmail.com</a>
 </p>
