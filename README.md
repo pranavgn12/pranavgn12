@@ -21,7 +21,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://cdn.simpleicons.org/fedora/FFFFFF"
      width="46"
      height="46" />&nbsp;
-<img src="https://img.shields.io/badge/AI%20%26%20ML-292d3b?style=flat-square&logoColor=white" width="100"/>
+<img src="https://img.shields.io/badge/AI%20%26%20ML-292d3b?style=flat-square&logoColor=white" width="100"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=git,github,gitlab,npm,vscode" alt="Tech stack" />&nbsp;
 <img src="https://cdn.simpleicons.org/make" height="40"  alt="Tech stack" />&nbsp;
 <img src="https://cdn.simpleicons.org/huggingface" height="40"  alt="Tech stack" />&nbsp;
