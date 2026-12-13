@@ -43,9 +43,9 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img width="46" height="46" alt="flipaclip-draw-2d-animation-thumbnail" src="https://github.com/user-attachments/assets/92173897-a479-455d-9a31-babbddd80e28" />
 <img src="https://krita.org/images/krita-logo-dark.svg"
      height="40"
-     alt="Krita" />
-<img width="118.79" height="46" alt="cavalry" src="https://github.com/user-attachments/assets/89f34eb9-b065-409a-b180-4d2fe7aa93c3" />
-
+     alt="Krita" />&nbsp;&nbsp;
+<img width="118.79" height="46" alt="cavalry" src="https://github.com/user-attachments/assets/89f34eb9-b065-409a-b180-4d2fe7aa93c3" />&nbsp;&nbsp;
+<img width="46" height="46" alt="opentonz" src="https://github.com/user-attachments/assets/3fda3d5c-b63d-402b-a538-830220dd4cb9" />&nbsp;&nbsp;
 </div>
 
 
