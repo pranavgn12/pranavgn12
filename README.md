@@ -1,6 +1,6 @@
 <div>
-
-### Hey 👋, I'm Pranav.
+     
+<img width="300" alt="hey" src="https://github.com/user-attachments/assets/afb3bb65-abf3-4f12-8f57-cba995310588" />
 
 Computer Science Engineering student at **JSS Science and Technology University**, interested in **Artificial Intelligence, Machine Learning, and software development**. I've worked on deep learning, RAG-based applications, and full-stack development. I'm also passionate about **science and technology**, and enjoy exploring scientific ideas, understanding how things work, and keeping up with new discoveries.
 
