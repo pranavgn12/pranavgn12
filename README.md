@@ -42,6 +42,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/make" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/huggingface" height="40"  alt="Tech stack" />&nbsp;&nbsp;
+<img src="https://www.raylib.com/common/img/raylib_logo.png" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/scratch/F9A825" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 </div>
 
