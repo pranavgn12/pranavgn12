@@ -1,4 +1,4 @@
-![Hey](Hey.gif)
+<img src="Hey.gif" alt="Hey" loading="eager" />
 
 <div>
 
