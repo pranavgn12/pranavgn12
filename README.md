@@ -17,7 +17,20 @@ Computer Science Engineering student at **JSS Science and Technology University*
 ## 🛠️ Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,mysql,linux,bash,windows,html,css,js,nodejs,neovim,ubuntu" alt="Tech stack" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=c" alt="C" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=python" alt="Python" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=java" alt="Java" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=linux" alt="Linux" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=bash" alt="Bash" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=windows" alt="Windows" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=html" alt="HTML" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=css" alt="CSS" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=neovim" alt="Neovim" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ubuntu" alt="Ubuntu" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/fedora/FFFFFF"
      width="46"
      height="46" />&nbsp;&nbsp;
