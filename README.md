@@ -36,7 +36,8 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://cdn.simpleicons.org/overleaf/47A141" alt="Overleaf" height="40">
 <img src="https://skillicons.dev/icons?i=blender" alt="Design and creative tools" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" alt="Inkscape" height="40">&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=ps,ae,pr,ai" alt="Design and creative tools" />&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ps,ae,pr,ai" alt="Design and creative tools" />&nbsp;
+<img width="46" height="46" alt="Adobe_Animate_CC_2027_logo svg" src="https://github.com/user-attachments/assets/c4f802c1-df53-4505-a29d-d0113c335a05" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" alt="GIMP" height="40">&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/markdown/6B7280" alt="Markdown" height="40">&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/audacity" alt="audacity" height="40">&nbsp;&nbsp;
