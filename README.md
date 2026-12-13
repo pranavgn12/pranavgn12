@@ -1,3 +1,5 @@
+![Hey](Hey.gif)
+
 <div>
 
 Hey 👋, I'm Pranav.
@@ -67,7 +69,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
      height="40"
      alt="Krita" />&nbsp;&nbsp;
 <img width="118.79" height="46" alt="cavalry" src="https://github.com/user-attachments/assets/89f34eb9-b065-409a-b180-4d2fe7aa93c3" />&nbsp;&nbsp;
-<img width="48" height="46" alt="opentonz" src="https://github.com/user-attachments/assets/3fda3d5c-b63d-402b-a538-830220dd4cb9" />&nbsp;&nbsp;
+<img width="48" height="46" alt="opentonz" src="https://github.com/user-attachments/assets/3fda-4d2a-a9ce-b180-4d2fe7aa93c3" />&nbsp;&nbsp;
 <img width="48" height="46" alt="DaVinci_Resolve_Studio" src="https://github.com/user-attachments/assets/1b6fd4fe-82fe-449e-a907-72cb7958564b" />&nbsp;&nbsp;
 
 </div>
@@ -102,7 +104,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/scratch/F9A825" width="38" alt="Scratch"/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" alt="Email"/>
+  <img src="https://cdn.simpleicons.org/gmail/EA4435" width="38" alt="Email"/>
 <br/>
 
 [LinkedIn](https://www.linkedin.com/in/pranav-gn/)&nbsp;&nbsp;&nbsp;&nbsp;
