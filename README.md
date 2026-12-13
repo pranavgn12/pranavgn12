@@ -25,6 +25,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://skillicons.dev/icons?i=git,github,gitlab,npm,vscode" alt="Tech stack" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/make" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/huggingface" height="40"  alt="Tech stack" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/scratch" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 </div>
 
 ## 🎨 Design & Creative Tools
@@ -39,10 +40,14 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" alt="GIMP" height="40">&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/markdown/6B7280" alt="Markdown" height="40">&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/audacity" alt="audacity" height="40">&nbsp;&nbsp;
+<img width="46" height="46" alt="flipaclip-draw-2d-animation-thumbnail" src="https://github.com/user-attachments/assets/92173897-a479-455d-9a31-babbddd80e28" />
 <img src="https://krita.org/images/krita-logo-dark.svg"
      height="40"
      alt="Krita" />
+<img width="118.79" height="46" alt="cavalry" src="https://github.com/user-attachments/assets/89f34eb9-b065-409a-b180-4d2fe7aa93c3" />
+
 </div>
+
 
 ## 📊 GitHub Statistics
 
