@@ -1,6 +1,6 @@
 <div>
 
-### Hey 👋 I'm Pranav,
+Hey 👋, I'm Pranav.
 
 Computer Science Engineering student at **JSS Science and Technology University**, interested in **Artificial Intelligence, Machine Learning, and software development**. I've worked on deep learning, RAG-based applications, and full-stack development. I'm also passionate about **science and technology**, and enjoy exploring scientific ideas, understanding how things work, and keeping up with new discoveries.
 
