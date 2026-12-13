@@ -25,7 +25,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://skillicons.dev/icons?i=git,github,gitlab,npm,vscode" alt="Tech stack" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/make" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/huggingface" height="40"  alt="Tech stack" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/scratch" height="40"  alt="Tech stack" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/scratch/F9A825" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 </div>
 
 ## 🎨 Design & Creative Tools
