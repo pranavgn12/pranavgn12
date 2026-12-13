@@ -35,7 +35,11 @@ Computer Science Engineering student at **JSS Science and Technology University*
      width="46"
      height="46" />&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/AI%20%26%20ML-292d3b?style=flat-square&logoColor=white" width="100"/>&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,npm,vscode" alt="Tech stack"  height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=git" alt="Git" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=gitlab" alt="GitLab" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=npm" alt="npm" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/make" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/huggingface" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/scratch/F9A825" height="40"  alt="Tech stack" />&nbsp;&nbsp;
@@ -49,7 +53,10 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://cdn.simpleicons.org/overleaf/47A141" alt="Overleaf" height="40">
 <img src="https://skillicons.dev/icons?i=blender" alt="Design and creative tools" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" alt="Inkscape" height="40">&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=ps,ae,pr,ai" alt="Design and creative tools"  height="48" />&nbsp;
+<img src="https://skillicons.dev/icons?i=ps" alt="Adobe Photoshop" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ae" alt="Adobe After Effects" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=pr" alt="Adobe Premiere Pro" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ai" alt="Adobe Illustrator" height="48"/>&nbsp;&nbsp;
 <img width="46" height="46" alt="Adobe_Animate_CC_2027_logo svg" src="https://github.com/user-attachments/assets/c4f802c1-df53-4505-a29d-d0113c335a05" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" alt="GIMP" height="40">&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/markdown/6B7280" alt="Markdown" height="40">&nbsp;&nbsp;
