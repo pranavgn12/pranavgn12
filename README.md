@@ -92,7 +92,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
 
 
 ## 🤝 Let's Connect
-
+<br/>
 <div align="center">
   <a href="https://www.linkedin.com/in/pranav-gn/"><img src="https://skillicons.dev/icons?i=linkedin" width="38" alt="LinkedIn"/></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
