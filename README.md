@@ -94,27 +94,17 @@ Computer Science Engineering student at **JSS Science and Technology University*
 ## 🤝 Let's Connect
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linkedin" width="38" alt="LinkedIn"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" alt="Instagram"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/discord/5865F2" width="38" alt="Discord"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/scratch/F9A825" width="38" alt="Scratch"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" alt="Email"/>
+  <a href="https://www.linkedin.com/in/pranav-gn/"><img src="https://skillicons.dev/icons?i=linkedin" width="38" alt="LinkedIn"/></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/_pranavgn_/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" alt="Instagram"/></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://discord.com/users/1165323951807934514"><img src="https://cdn.simpleicons.org/discord/5865F2" width="38" alt="Discord"/></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://scratch.mit.edu/users/pranavhaha/"><img src="https://cdn.simpleicons.org/scratch/F9A825" width="38" alt="Scratch"/></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:pranavgn2005@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" alt="Email"/></a>
+</div>
 <br/>
-
-[LinkedIn](https://www.linkedin.com/in/pranav-gn/)&nbsp;&nbsp;&nbsp;&nbsp;
-[Instagram](https://www.instagram.com/_pranavgn_/)&nbsp;&nbsp;&nbsp;&nbsp;
-[Discord](https://discord.com/users/1165323951807934514)&nbsp;&nbsp;&nbsp;&nbsp;
-[Scratch](https://scratch.mit.edu/users/pranavhaha/)&nbsp;&nbsp;&nbsp;&nbsp;
-[Email](mailto:pranavgn2005@gmail.com)
-</div>
-
-
-</div>
-
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=pranavgn12&style=flat-square&color=blue" alt="Profile views" />
 </div>
