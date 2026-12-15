@@ -27,8 +27,9 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://skillicons.dev/icons?i=html" alt="HTML" height="48"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=css" alt="CSS" height="48"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="48"/>&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=ts" alt="JavaScript" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" height="48"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" height="48"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/fastapi" alt="fast_api" height="48"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=neovim" alt="Neovim" height="48"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=ubuntu" alt="Ubuntu" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/fedora/FFFFFF"
