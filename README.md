@@ -45,8 +45,8 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://cdn.simpleicons.org/huggingface" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 <img src="https://www.raylib.com/common/img/raylib_logo.png" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 <img width="45" height="45" alt="46011144" src="https://cdn.simpleicons.org/opengl" />
-<img width="45" height="45" alt="46011144" src="https://cdn.simpleicons.org/webassembly" />
 <img width="45" height="45" alt="46011144" src="https://github.com/user-attachments/assets/2c5c14a6-ddf4-4d0e-ac09-bbd4779765a2" />
+<img width="45" height="45" alt="46011144" src="https://cdn.simpleicons.org/webassembly" />
 <img src="https://cdn.simpleicons.org/scratch/F9A825" height="40"  alt="Tech stack" />&nbsp;&nbsp;
 </div>
 
