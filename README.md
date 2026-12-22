@@ -11,7 +11,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
 | [Neural Network Prediction of a Chaotic Double Pendulum](https://github.com/pranavgn12/Neural-network-prediction-of-chaotic-double-pendulum-motion) | A PyTorch project that learns the dynamics of a chaotic double pendulum and compares the learned model with the exact physical solution. |
 | [Blockchain Charity Donation Simulation](https://github.com/pranavgn12/Blockchain-charity-donation-simulation) | An educational blockchain platform demonstrating signed donations, campaign voting, fund release, mining, validation, refunds, and recovery. |
 | [Fluid Simulation](https://github.com/pranavgn12/Fluid-Simulation) | Fluid simulation based on the Navier–Stokes equations. |
-| [GitHub Visualizer](https://github.com/pranavgn12/github-visualizer) | Visualize GitHub repositories. |
+| [GitHub Visualizer](https://github.com/pranavgn12/github-visualizer) | Explore GitHub repository structures on an interactive canvas, powered by a C++/WASM engine built with raylib. |
 
 ## 🛠️ Tech Stack
 
