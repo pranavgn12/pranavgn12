@@ -32,9 +32,7 @@ Computer Science Engineering student at **JSS Science and Technology University*
 <img src="https://cdn.simpleicons.org/fastapi" alt="fast_api" height="48"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=neovim" alt="Neovim" height="48"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=ubuntu" alt="Ubuntu" height="48"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/fedora/FFFFFF"
-     width="46"
-     height="46" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/fedora/FFFFFF" width="46" height="46" />&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/AI%20%26%20ML-292d3b?style=flat-square&logoColor=white" width="100"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=git" alt="Git" height="48"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="48"/>&nbsp;&nbsp;
