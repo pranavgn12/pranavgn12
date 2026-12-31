@@ -1,4 +1,32 @@
+<table>
+<tr>
+<td width="55%" valign="top">
 <img width="500" src="https://github.com/pranavgn12/pranavgn12/blob/main/github-metrics.svg">
+</td>
+<td width="45%" valign="top">
+
+### 🌐 Beyond GitHub
+[Explore my corner of the internet ↗](https://quirkly.me/)
+
+### 📄 Resume
+[View my Resume ↗](YOUR_RESUME_LINK)
+
+### 💻 My Setup
+- **OS:** Fedora Linux
+- **Desktop:** GNOME / Wayland
+- **Editor:** Kate
+- **Terminal:** Foot
+
+### 🔭 Interests
+- Artificial Intelligence & Machine Learning
+- Physics, Mathematics & Scientific Computing
+- Science and Technolology 
+- Computer Graphics & Simulations
+- Software Development & Web Development
+
+</td>
+</tr>
+</table>
 <div>
 <img width="300" alt="hey" src="https://github.com/user-attachments/assets/3065718c-eceb-4bdc-aa4a-20a64600241d" />
 
