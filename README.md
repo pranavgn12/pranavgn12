@@ -7,7 +7,8 @@
 
 ### 🌐 Beyond GitHub
 [Explore my corner of the internet ↗](https://quirkly.me/)
-
+### 🧪 Try It Out
+<a href="https://quirkly.me/github-visualizer/build">GitHub Visualizer ↗</a>
 ### 📄 Resume
 [View my Resume ↗](YOUR_RESUME_LINK)
 
