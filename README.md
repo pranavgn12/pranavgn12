@@ -78,19 +78,11 @@ Computer Science Engineering student at **JSS Science and Technology University*
 ## 📊 GitHub Statistics
 
 <div align="center">
-
-<table>
-<tr>
-<td><img src="https://github-readme-stats.vercel.app/api?username=pranavgn12&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true" alt="Pranav's GitHub Stats" width="100%"></td>
-<td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavgn12&layout=compact&theme=dracula&hide_border=true&langs_count=8" alt="Top Languages" width="100%"></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><img src="https://streak-stats.demolab.com?user=pranavgn12&theme=dracula&hide_border=true" alt="GitHub Streak"></td>
-</tr>
-</table>
-
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pranavgn12&theme=gruvbox" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pranavgn12&theme=gruvbox"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pranavgn12&theme=gruvbox"/>
+<img src="https://github.com/pranavgn12/pranavgn12/blob/main/github-metrics.svg" width="60%"/>
 </div>
-
 
 
 ## 🤝 Let's Connect
