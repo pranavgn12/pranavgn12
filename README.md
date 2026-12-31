@@ -1,4 +1,6 @@
-<img width="800" src="https://github.com/pranavgn12/pranavgn12/blob/main/github-metrics.svg">
+<div align="center">
+<img width="500" src="https://github.com/pranavgn12/pranavgn12/blob/main/github-metrics.svg">
+</div>
 <div>
 <img width="300" alt="hey" src="https://github.com/user-attachments/assets/3065718c-eceb-4bdc-aa4a-20a64600241d" />
 
