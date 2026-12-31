@@ -78,7 +78,7 @@ I am Computer Science Engineering student at **JSS Science and Technology Univer
 </div>
 
 
-## Connect me on
+## Connect with me
 <br/>
 <div align="center">
   <a href="https://www.linkedin.com/in/pranav-gn/"><img src="https://skillicons.dev/icons?i=linkedin" width="38" alt="LinkedIn"/></a>
