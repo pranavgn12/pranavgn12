@@ -29,9 +29,10 @@
 </tr>
 </table>
 <div>
-<img width="300" alt="hey" src="https://github.com/user-attachments/assets/3065718c-eceb-4bdc-aa4a-20a64600241d" />
 
-I am Computer Science Engineering student at **JSS Science and Technology University**, Mysuru. I am interested in **Artificial Intelligence, Machine Learning, and software development**. I've worked on deep learning, RAG-based applications, and full-stack development. I'm also passionate about **science and technology**, and enjoy exploring scientific ideas, understanding how things work, and keeping up with new discoveries.
+<img width="200" alt="hey" src="https://github.com/user-attachments/assets/3065718c-eceb-4bdc-aa4a-20a64600241d" />
+
+I am Computer Science Engineering student at **JSS Science and Technology University**, Mysuru. I've made projects involving deep learning, RAG-based applications,  full-stack development, blockchain,  physics simulations and computer graphics.
 
 ## 📌 Pinned Projects
 
