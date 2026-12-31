@@ -17,14 +17,6 @@
 - **Desktop:** GNOME / Wayland
 - **Editor:** Kate
 - **Terminal:** Foot
-
-### 🔭 Interests
-- Artificial Intelligence & Machine Learning
-- Physics, Mathematics & Scientific Computing
-- Science and Technolology 
-- Computer Graphics & Simulations
-- Software Development & Web Development
-
 </td>
 </tr>
 </table>
@@ -33,6 +25,13 @@
 <img width="200" alt="hey" src="https://github.com/user-attachments/assets/3065718c-eceb-4bdc-aa4a-20a64600241d" />
 
 I am Computer Science Engineering student at **JSS Science and Technology University**, Mysuru. I've made projects involving deep learning, RAG-based applications,  full-stack development, blockchain,  physics simulations and computer graphics.
+
+### 🔭 Interests
+- Artificial Intelligence & Machine Learning
+- Physics, Mathematics & Scientific Computing
+- Science and Technolology 
+- Computer Graphics & Simulations
+- Software Development & Web Development
 
 ## 📌 Pinned Projects
 
