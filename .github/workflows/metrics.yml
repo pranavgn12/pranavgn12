@@ -18,10 +18,12 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
 
           user: pranavgn12
           filename: github-metrics.svg
           base: ""
+          template: classic
           config_timezone: Asia/Kolkata
 
           # Coding habits
@@ -33,7 +35,7 @@ jobs:
           plugin_habits_charts_type: graph
           plugin_habits_trim: yes
 
-          # Recent language activity within habits
+          # Recent language activity
           plugin_habits_languages_limit: 8
           plugin_habits_languages_threshold: 0%
 
