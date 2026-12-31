@@ -13,10 +13,11 @@
 [View my Resume ↗](https://drive.google.com/file/d/1mlSRGpDJeyVsnctlZdTyeQORUIdyg9Gu/view?usp=sharing)
 
 ### 💻 My Setup
-- **OS:** Fedora Linux
-- **Desktop:** GNOME / Wayland
-- **Editor:** Kate
-- **Terminal:** Foot
+- **OS:** Fedora Linux  <img src="https://cdn.simpleicons.org/fedora/51A2DA" width="20" /> 
+- **Desktop:** GNOME / Wayland  <img src="https://cdn.simpleicons.org/gnome/4A86CF" width="20" /> 
+- **Editor:** Kate  <img width="24" alt="kate-3000px" src="https://github.com/user-attachments/assets/46d486cf-07d7-4479-b71e-74b82f3a79fb" />
+- **Terminal:** Foot  <img width="24"  alt="8edf284d-5ce4-4d52-ab31-350866aaa79e" src="https://github.com/user-attachments/assets/86e0be2b-ee90-47ea-b1b5-eb37ddbd4551" />
+
 </td>
 </tr>
 </table>
