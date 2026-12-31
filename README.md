@@ -10,7 +10,7 @@
 ### 🧪 Try It Out
 <a href="https://quirkly.me/github-visualizer/build">GitHub Visualizer ↗</a>
 ### 📄 Resume
-[View my Resume ↗](YOUR_RESUME_LINK)
+[View my Resume ↗](https://drive.google.com/file/d/1mlSRGpDJeyVsnctlZdTyeQORUIdyg9Gu/view?usp=sharing)
 
 ### 💻 My Setup
 - **OS:** Fedora Linux
