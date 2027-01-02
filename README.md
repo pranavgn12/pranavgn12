@@ -2,6 +2,8 @@
 <tr>
 <td width="55%" valign="top">
 <img width="500" src="https://github.com/pranavgn12/pranavgn12/blob/main/github-metrics.svg">
+     
+[![Metrics](https://github.com/pranavgn12/pranavgn12/actions/workflows/metrics.yml/badge.svg)](https://github.com/pranavgn12/pranavgn12/actions/workflows/metrics.yml)
 </td>
 <td width="45%" valign="top">
 
